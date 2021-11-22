@@ -15,3 +15,4 @@ pallas-multiplexer = { path = "../pallas-multiplexer/" }
 pallas-machines = { path = "../pallas-machines/" }
 pallas-handshake = { path = "../pallas-handshake/" }
 pallas-blockfetch = { path = "../pallas-blockfetch/" }
+pallas-txsubmission = { path = "../pallas-txsubmission/" }
