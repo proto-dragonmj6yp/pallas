@@ -16,7 +16,7 @@ hex = "0.4.3"
 itertools = "0.13.0"
 pallas-codec = { version = "=1.0.0-alpha.2", path = "../pallas-codec" }
 pallas-crypto = { version = "=1.0.0-alpha.2", path = "../pallas-crypto" }
-rand = "0.8.5"
+rand = "0.9.2"
 socket2 = "0.5.5"
 thiserror = "1.0.31"
 tokio = { version = "1", features = ["rt", "net", "io-util", "time", "sync", "macros"] }
